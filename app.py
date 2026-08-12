@@ -282,13 +282,13 @@ class TelegramUploaderApp(ctk.CTk):
         form.columnconfigure(1, weight=1)
 
         # Bot Token
-        ctk.CTkLabel(form, text="Bot Token:", font=ctk.CTkFont(weight="bold")).grid(row=0, column=0, anchor="w", pady=10)
+        ctk.CTkLabel(form, text="Bot Token:", font=ctk.CTkFont(weight="bold")).grid(row=0, column=0, sticky="w", pady=10)
         self.token_entry = ctk.CTkEntry(form, placeholder_text="Paste Bot Token here (e.g. 123456789:ABCdef...)")
         self.token_entry.insert(0, self.config_data.get("bot_token", ""))
         self.token_entry.grid(row=0, column=1, sticky="ew", padx=(15, 0), pady=10)
 
         # Chat ID
-        ctk.CTkLabel(form, text="Chat ID:", font=ctk.CTkFont(weight="bold")).grid(row=1, column=0, anchor="w", pady=10)
+        ctk.CTkLabel(form, text="Chat ID:", font=ctk.CTkFont(weight="bold")).grid(row=1, column=0, sticky="w", pady=10)
         self.chat_entry = ctk.CTkEntry(form, placeholder_text="Your numerical Telegram Chat ID")
         self.chat_entry.insert(0, self.config_data.get("chat_id", ""))
         self.chat_entry.grid(row=1, column=1, sticky="ew", padx=(15, 0), pady=10)
